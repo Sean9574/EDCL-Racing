@@ -1,5 +1,15 @@
 # EC Racing
 
+### **Take-home Assignment Disclaimer**
+* Author Name:Sean Brainard (LTU ID:000792986)
+* Work Ownership: This work is my own. It is not a copy from someone (Yes/No):Yes 
+* GenAI Assistance: Percentage of code generated with AI tools: 75%% (Used to generate simulation enviroment help with code and testing.)
+* Understanding: I understand every part of this code (Yes/No): Yes 
+* Confidence: I am confident that I can modify, adapt, and extend this code on my own (Yes/No):Yes
+
+
+
+
 EC Racing compares methods for finding small neural network driving controllers. Eight controllers race in a top-down 2D
 simulator. The cars have the top speed of a Formula 1 car and two to three times its grip (5 g at low speed, rising to
 10 g at 250 km/h; at most 378 km/h; no engine power or drag model). Easy to Hard are generated circuits at Formula 1
